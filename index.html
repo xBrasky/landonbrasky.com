@@ -36,6 +36,7 @@
         <li><a href="index.html" class="active">Home</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
         <li><a href="involvement.html">Involvement</a></li>
       </ul>
@@ -99,7 +100,7 @@
             <div class="stat-label">Expected Graduation</div>
           </div>
           <div class="stat-card">
-            <div class="stat-num" data-target="2" data-suffix="+">2+</div>
+            <div class="stat-num" data-target="3" data-suffix="+">3+</div>
             <div class="stat-label">Internships Completed</div>
           </div>
           <div class="stat-card">
@@ -158,7 +159,8 @@
             <span class="skill-tag">Process Improvement</span>
             <span class="skill-tag">Material Flow</span>
             <span class="skill-tag">Performance Benchmarking</span>
-            <span class="skill-tag">Site Optimization</span>
+            <span class="skill-tag">PLC &amp; Machine Vision Integration</span>
+            <span class="skill-tag">Systems Testing &amp; Validation</span>
           </div>
         </div>
 
@@ -166,8 +168,9 @@
           <h3 class="skill-group-title">Technology</h3>
           <div class="skill-tags">
             <span class="skill-tag">Python</span>
-            <span class="skill-tag">MATLAB</span>
-            <span class="skill-tag">AutoCAD</span>
+            <span class="skill-tag">SQL / Database Design</span>
+            <span class="skill-tag">Power BI</span>
+            <span class="skill-tag">CAD (Fusion 360)</span>
             <span class="skill-tag">ERP Systems</span>
             <span class="skill-tag">AMR Systems</span>
             <span class="skill-tag">AI Agents</span>
@@ -215,9 +218,10 @@
               <div class="timeline-badge">Current</div>
             </div>
             <ul class="timeline-list">
-              <li>Developed Autonomous Mobile Robot proof of concept for automated material delivery</li>
-              <li>Built and tested AI Agent solutions for production use</li>
-              <li>Led site optimization projects focused on material flow and performance benchmarking</li>
+              <li>Built and proposed an automated laser-etching station — PLC-controlled laser, Cognex machine-vision cameras, and a live AI-assisted Python/SQL tracking system — to mark serial numbers and UL labels on a production line</li>
+              <li>Developed counter-sync logic (TCP communication + firmware-level patch) to keep laser, camera, and database counters aligned across 5 product configurations; diagnosed and fixed a style-switching defect causing serial mismatches</li>
+              <li>Built AI-based agents supporting manufacturing equipment maintenance and troubleshooting</li>
+              <li>Evaluated AMR/AGV material delivery and fork-truck fleet efficiency, and mapped material flow into a shelf-relocation plan that reduced production waste</li>
             </ul>
           </div>
         </div>
@@ -236,13 +240,49 @@
               </div>
             </div>
             <ul class="timeline-list">
-              <li>Drove aftermarket product optimization to improve performance and manufacturability</li>
-              <li>Improved spindle fitting processes through custom tool manufacturing</li>
-              <li>Integrated workflows with ERP systems to streamline operations</li>
+              <li>Conducted inventory analysis and vendor communications to optimize aftermarket offerings and increase profit margins</li>
+              <li>Improved spindle fitting by designing and manufacturing new lap tools</li>
+              <li>Integrated part data into a new ERP system, organized barcode systems, and tested devices, recording flaws and inefficiencies</li>
             </ul>
           </div>
         </div>
 
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ── PROJECTS ── -->
+  <section class="section" id="projects">
+    <div class="section-inner">
+      <p class="section-eyebrow">Personal Projects</p>
+      <h2 class="section-title">What I've Built</h2>
+
+      <div class="projects-grid">
+        <div class="edu-card fade-in">
+          <div>
+            <div class="edu-degree">Automated Equity Screening &amp; Trading Algorithm</div>
+            <p class="inv-desc" style="margin-bottom:1.25rem;">Built a Python algorithm connecting to market-data and brokerage APIs to continuously screen the equity market against custom value/momentum criteria, automating trade execution and fund allocation to rebalance a live portfolio toward top-scoring positions.</p>
+            <div class="edu-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Market Data APIs</span>
+              <span class="tag">Brokerage APIs</span>
+              <span class="tag">Automation</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-card fade-in">
+          <div>
+            <div class="edu-degree">Personal Portfolio Website</div>
+            <p class="inv-desc" style="margin-bottom:1.25rem;">Designed and built this site (landonbrasky.com) from scratch to showcase my projects, experience, and involvement.</p>
+            <div class="edu-tags">
+              <span class="tag">HTML/CSS/JS</span>
+              <span class="tag">Design</span>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -268,7 +308,7 @@
           <div class="contact-value">landon-brasky</div>
         </a>
 
-        <a href="Resume/Landon_Resume_12_12_25.pdf" target="_blank" class="contact-card contact-card-accent fade-in">
+        <a href="Resume/Landon_Resume_8_5_26.pdf" target="_blank" class="contact-card contact-card-accent fade-in">
           <div class="contact-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
