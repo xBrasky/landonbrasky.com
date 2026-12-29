@@ -1,3 +1,5 @@
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
 // ── NAV SCROLL + PROGRESS ──
 const nav         = document.getElementById('nav');
 const navProgress = document.getElementById('navProgress');
@@ -17,31 +19,30 @@ window.addEventListener('scroll', () => {
 const navToggle = document.getElementById('navToggle');
 const navLinks  = document.getElementById('navLinks');
 
-navToggle.addEventListener('click', () => {
-  navLinks.classList.toggle('open');
-  navToggle.classList.toggle('active');
-  document.body.style.overflow = navLinks.classList.contains('open') ? 'hidden' : '';
-});
+function setMenu(open) {
+  navLinks.classList.toggle('open', open);
+  navToggle.classList.toggle('active', open);
+  navToggle.setAttribute('aria-expanded', String(open));
+  document.body.style.overflow = open ? 'hidden' : '';
+}
+navToggle.addEventListener('click', () => setMenu(!navLinks.classList.contains('open')));
+navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
-navLinks.querySelectorAll('a').forEach(link => {
-  link.addEventListener('click', () => {
-    navLinks.classList.remove('open');
-    navToggle.classList.remove('active');
-    document.body.style.overflow = '';
-  });
-});
+// ── ACTIVE SECTION IN NAV ──
+const navAnchors = [...navLinks.querySelectorAll('a[href^="#"]')];
+const sectionObserver = new IntersectionObserver(
+  entries => entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    navAnchors.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id));
+  }),
+  { rootMargin: '-45% 0px -50% 0px' }
+);
+document.querySelectorAll('main section[id]').forEach(sec => sectionObserver.observe(sec));
 
 // ── BACK TO TOP ──
 if (backToTop) {
   backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-}
-
-// ── CURSOR GLOW ──
-const cursorGlow = document.getElementById('cursorGlow');
-if (cursorGlow && window.matchMedia('(pointer: fine)').matches) {
-  document.addEventListener('mousemove', e => {
-    cursorGlow.style.transform = `translate(${e.clientX - 250}px, ${e.clientY - 250}px)`;
-  }, { passive: true });
 }
 
 // ── SCROLL REVEAL ──
@@ -60,12 +61,17 @@ document.querySelectorAll('.fade-in').forEach(el => revealObserver.observe(el));
 document.querySelectorAll('a[href^="#"]').forEach(a => {
   a.addEventListener('click', e => {
     const target = document.querySelector(a.getAttribute('href'));
-    if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
+      history.replaceState(null, '', a.getAttribute('href'));
+    }
   });
 });
 
 // ── ANIMATED COUNTERS ──
 function animateCounter(el) {
+  if (reduceMotion) return;
   const target = parseInt(el.dataset.target, 10);
   const suffix = el.dataset.suffix || '';
   const start  = target > 100 ? target - 12 : 0;
@@ -90,36 +96,9 @@ const counterObserver = new IntersectionObserver(
 );
 document.querySelectorAll('.stat-num[data-target]').forEach(el => counterObserver.observe(el));
 
-// ── TYPING ANIMATION ──
-const phrases = [
-  'Problem-solver. Builder. Leader.',
-  'Manufacturing Engineering Intern.',
-  'Industrial Engineering @ Purdue.',
-  'Lean Six Sigma Green Belt.',
-  'Robotics Driver, Builder & Programmer.',
-];
-const typedEl = document.getElementById('typedText');
-if (typedEl) {
-  let pi = 0, ci = 0, del = false;
-  function type() {
-    const cur = phrases[pi];
-    if (!del) {
-      typedEl.textContent = cur.slice(0, ci + 1);
-      ci++;
-      if (ci === cur.length) { setTimeout(() => { del = true; type(); }, 2400); return; }
-    } else {
-      typedEl.textContent = cur.slice(0, ci - 1);
-      ci--;
-      if (ci === 0) { del = false; pi = (pi + 1) % phrases.length; }
-    }
-    setTimeout(type, del ? 32 : 52);
-  }
-  setTimeout(type, 1600);
-}
-
 // ── CONSTELLATION PARTICLES ──
 const canvas = document.getElementById('particleCanvas');
-if (canvas && window.matchMedia('(min-width: 768px)').matches) {
+if (canvas && !reduceMotion && window.matchMedia('(min-width: 768px)').matches) {
   const ctx = canvas.getContext('2d');
   let W, H, particles = [];
 
