@@ -2,287 +2,254 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Landon Brasky: Industrial Engineering student at Purdue (May 2027), Advanced Manufacturing Engineering Intern at Allegion, Lean Six Sigma Green Belt." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Landon Brasky: Industrial Engineering student at Purdue (May 2027) building automated manufacturing systems. Advanced Manufacturing Engineering Intern at Allegion, Lean Six Sigma Green Belt." />
   <meta property="og:title" content="Landon Brasky | Industrial Engineer" />
-  <meta property="og:description" content="Purdue Industrial Engineering (May 2027). Automation, machine vision, and process improvement in manufacturing." />
+  <meta property="og:description" content="Automation, machine vision, and process improvement in manufacturing." />
   <meta property="og:image" content="https://landonbrasky.com/images/profile.jpg" />
   <meta property="og:url" content="https://landonbrasky.com/" />
-  <meta name="theme-color" content="#09090b" />
+  <meta name="theme-color" content="#08080a" />
   <title>Landon Brasky | Industrial Engineer</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f97316'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3ELB%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2308080a'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='800' fill='%23ff6b1a' text-anchor='middle'%3ELB%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <a href="#main" class="skip-link">Skip to content</a>
+  <a href="#main" class="skip">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" id="glow" aria-hidden="true"></div>
 
-  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
-
-  <!-- ── NAV ── -->
-  <nav class="nav" id="nav" aria-label="Main">
-    <div class="nav-progress" id="navProgress"></div>
-    <div class="nav-inner">
-      <a href="#home" class="nav-logo" aria-label="Landon Brasky, back to top">LB</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#certifications">Certifications</a></li>
-        <li><a href="#leadership">Leadership</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><a href="Resume/Landon_Resume_9_30_26.pdf" target="_blank" rel="noopener" class="nav-cta">Resume</a></li>
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#home" class="nav-logo" aria-label="Landon Brasky, back to top">LB<span>.</span></a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="#about" data-nav="about">About</a></li>
+        <li><a href="#work" data-nav="work">Work</a></li>
+        <li><a href="#contact" data-nav="contact">Contact</a></li>
       </ul>
-    </div>
-  </nav>
+    </nav>
+    <a href="Resume/Landon_Resume_9_30_26.pdf" target="_blank" rel="noopener" class="nav-cta">Resume<span aria-hidden="true">↗</span></a>
+  </header>
 
   <main id="main">
 
-  <!-- ── HERO ── -->
-  <section class="hero hero-compact" id="home">
-    <div class="hero-bg">
-      <canvas id="particleCanvas" class="particle-canvas"></canvas>
-      <div class="blob blob-1"></div>
-      <div class="blob blob-2"></div>
-    </div>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-grid wrap">
+        <div class="hero-copy">
+          <p class="status"><span class="status-dot"></span>Open to full-time roles from May 2027</p>
+          <h1 class="hero-name" aria-label="Landon Brasky">
+            <span class="line" id="line1"><span data-split>Landon</span></span>
+            <span class="line line-outline" id="line2"><span data-split data-offset="6">Brasky</span></span>
+          </h1>
+          <div class="hero-meta" id="heroMeta">
+            <p class="hero-role">Industrial Engineer<span class="sep">/</span>Automation<span class="sep">/</span>Process<span class="sep">/</span>Leadership</p>
+            <div class="hero-actions">
+              <a href="#work" class="btn btn-solid">See my work <span aria-hidden="true">↓</span></a>
+              <a href="https://www.linkedin.com/in/landon-brasky-78458227b" target="_blank" rel="noopener" class="btn btn-line">LinkedIn <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
 
-    <div class="hero-inner">
-      <div class="hero-content">
-        <p class="eyebrow">Industrial Engineer · Purdue 2027</p>
-        <h1 class="hero-name">Landon<br>Brasky</h1>
-        <p class="hero-sub">I build automated systems that make manufacturing lines more accurate and less wasteful. I also lead teams, from a VEX Worlds robotics squad to campus small groups.</p>
-        <div class="hero-actions">
-          <a href="Resume/Landon_Resume_9_30_26.pdf" target="_blank" rel="noopener" class="btn btn-primary">
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3"/></svg>
-            Download Resume
-          </a>
-          <a href="https://www.linkedin.com/in/landon-brasky-78458227b" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+        <figure class="hero-photo" id="heroPhoto">
+          <div class="photo-clip">
+            <img src="images/profile.jpg" alt="Landon Brasky at Purdue University" width="900" height="1350" fetchpriority="high" />
+          </div>
+          <span class="corner c-tl"></span><span class="corner c-tr"></span>
+          <span class="corner c-bl"></span><span class="corner c-br"></span>
+          <figcaption class="mono">FIG. 01 · WEST LAFAYETTE, IN</figcaption>
+        </figure>
+      </div>
+
+      <a href="#about" class="scroll-cue mono" aria-label="Scroll to About"><span>Scroll</span><i></i></a>
+    </section>
+
+    <!-- TOOLKIT MARQUEE -->
+    <div class="marquee" aria-label="Toolkit">
+      <div class="marquee-track" id="marquee">
+        <div class="marquee-set">
+          <span>Python</span><b>✦</b><span>SQL</span><b>✦</b><span class="o">PLC Integration</span><b>✦</b><span>Cognex Machine Vision</span><b>✦</b><span class="o">Lean Six Sigma</span><b>✦</b><span>DMAIC</span><b>✦</b><span class="o">Fusion 360</span><b>✦</b><span>Power BI</span><b>✦</b><span class="o">Material Flow</span><b>✦</b><span>ERP Systems</span><b>✦</b><span class="o">AI Agents</span><b>✦</b><span>Systems Validation</span><b>✦</b>
+        </div>
+        <div class="marquee-set" aria-hidden="true">
+          <span>Python</span><b>✦</b><span>SQL</span><b>✦</b><span class="o">PLC Integration</span><b>✦</b><span>Cognex Machine Vision</span><b>✦</b><span class="o">Lean Six Sigma</span><b>✦</b><span>DMAIC</span><b>✦</b><span class="o">Fusion 360</span><b>✦</b><span>Power BI</span><b>✦</b><span class="o">Material Flow</span><b>✦</b><span>ERP Systems</span><b>✦</b><span class="o">AI Agents</span><b>✦</b><span>Systems Validation</span><b>✦</b>
         </div>
       </div>
+    </div>
 
-      <div class="hero-visual">
-        <div class="photo-frame" id="photoFrame">
-          <img src="images/profile.jpg" alt="Landon Brasky" class="photo"
-               onload="document.getElementById('photoFrame').classList.add('has-photo')" />
-          <div class="photo-initials">LB</div>
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <p class="label mono" data-reveal><span>01</span>About</p>
+        <p class="statement" id="statement">I build <em>automated systems</em> that make manufacturing lines <em>more accurate</em> and <em>less wasteful</em>. That means wiring lasers, vision cameras, and databases into one live system, or rethinking how material moves across a plant floor. Years of competitive robotics taught me to <em>design under constraints</em> and <em>lead the team</em> doing it.</p>
+
+        <dl class="facts">
+          <div class="fact" data-reveal>
+            <dt class="mono">Education</dt>
+            <dd><strong>B.S. Industrial Engineering</strong>Purdue University, School of Engineering<br>May 2027 · Management Minor</dd>
+          </div>
+          <div class="fact" data-reveal style="--d:120ms">
+            <dt class="mono">Based in</dt>
+            <dd><strong>Cicero, Indiana</strong>Greater Indianapolis area</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- WORK (tabs) -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <p class="label mono" data-reveal><span>02</span>Work</p>
+        <h2 class="title" data-reveal>Built, led &amp; <span class="outline">certified.</span></h2>
+
+        <div class="tabs-bar">
+          <div class="tabs" role="tablist" aria-label="Work categories" id="tabs">
+            <span class="tab-ind" aria-hidden="true"></span>
+            <button role="tab" id="tab-experience" aria-controls="panel-experience" aria-selected="true" data-key="experience">Experience<sup>02</sup></button>
+            <button role="tab" id="tab-leadership" aria-controls="panel-leadership" aria-selected="false" tabindex="-1" data-key="leadership">Leadership<sup>02</sup></button>
+            <button role="tab" id="tab-certifications" aria-controls="panel-certifications" aria-selected="false" tabindex="-1" data-key="certifications"><span class="t-long">Certifications</span><span class="t-short">Certs</span><sup>01</sup></button>
+            <button role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1" data-key="projects">Projects<sup>02</sup></button>
+          </div>
         </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- ── HIGHLIGHTS (bento) ── -->
-  <section class="bento-wrap" aria-label="Highlights">
-    <div class="bento">
-
-      <a href="#experience" class="tile tile-now fade-in">
-        <span class="tile-label"><span class="live-dot"></span>Now</span>
-        <img src="images/doc_logo_ALLE-H_000.png" alt="Allegion" class="tile-logo" />
-        <h2 class="tile-title">Advanced Manufacturing Engineering Intern</h2>
-        <p class="tile-text">Building a machine-vision laser-etching station that ties a PLC-controlled laser and Cognex cameras into a live Python/SQL tracking system.</p>
-        <span class="tile-arrow" aria-hidden="true">→</span>
-      </a>
-
-      <a href="#certifications" class="tile tile-cert fade-in">
-        <span class="tile-label">Certification</span>
-        <div class="tile-cert-img"><img src="images/lssgb.png" alt="Lean Six Sigma Green Belt certificate" /></div>
-        <h2 class="tile-title">Lean Six Sigma Green Belt</h2>
-        <p class="tile-text">IISE · May 2025</p>
-        <span class="tile-arrow" aria-hidden="true">→</span>
-      </a>
-
-      <a href="#leadership" class="tile tile-vex fade-in">
-        <span class="tile-label">VEX Worlds 2023</span>
-        <div class="tile-big">34<span>/811</span></div>
-        <p class="tile-text">teams worldwide. I co-founded and led the team, which qualified for Worlds 3×.</p>
-        <span class="tile-arrow" aria-hidden="true">→</span>
-      </a>
-
-      <div class="tile tile-edu fade-in">
-        <span class="tile-label">Education</span>
-        <h2 class="tile-title">B.S. Industrial Engineering</h2>
-        <p class="tile-text">Purdue University · May 2027<br>Management Minor</p>
-      </div>
-
-      <a href="#leadership" class="tile tile-salt fade-in">
-        <span class="tile-label">Leadership</span>
-        <h2 class="tile-title">Student Leader, Salt Company</h2>
-        <p class="tile-text">I lead weekly small groups and help with campus-wide outreach.</p>
-        <span class="tile-arrow" aria-hidden="true">→</span>
-      </a>
-
-      <a href="#projects" class="tile tile-proj fade-in">
-        <span class="tile-label">Side Project</span>
-        <h2 class="tile-title">Automated Trading Algorithm</h2>
-        <p class="tile-text">Python, market-data and brokerage APIs, running a live portfolio.</p>
-        <span class="tile-arrow" aria-hidden="true">→</span>
-      </a>
-
-    </div>
-  </section>
-
-  <!-- ── EXPERIENCE ── -->
-  <section class="section" id="experience">
-    <div class="section-inner">
-      <p class="section-eyebrow">Experience</p>
-      <h2 class="section-title">Where I've Worked</h2>
-
-      <div class="timeline">
-        <article class="timeline-item fade-in">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card">
-            <div class="timeline-header">
-              <div>
-                <p class="timeline-date">May 2025 – Present · Carmel, IN</p>
-                <h3 class="timeline-role">Advanced Manufacturing Engineering Intern</h3>
-                <p class="timeline-term">2 summer terms + academic-year part-time</p>
+        <!-- Experience -->
+        <div class="panel show" role="tabpanel" id="panel-experience" aria-labelledby="tab-experience" tabindex="0">
+          <article class="job">
+            <div class="job-side">
+              <p class="mono job-when">May 2025 – Present</p>
+              <div class="job-co">
+                <span class="chip"><img src="images/doc_logo_ALLE-H_000.png" alt="Allegion" /></span>
+                <span class="pill-live">Current</span>
               </div>
-              <img src="images/doc_logo_ALLE-H_000.png" alt="Allegion" class="company-logo" />
+              <p class="mono job-where">Carmel, IN · 2 summers + part-time</p>
             </div>
-            <ul class="timeline-list">
-              <li>Built and proposed an <strong>automated laser-etching station</strong> to mark serial numbers and UL labels, tying a PLC-controlled laser and Cognex vision cameras into a live Python/SQL tracking system</li>
-              <li>Developed <strong>counter-sync logic</strong> (TCP plus a firmware-level patch) to keep laser, camera, and database counters aligned across 5 product configurations, and fixed a style-switching defect causing serial mismatches</li>
-              <li>Developed <strong>AI-based agents</strong> supporting equipment maintenance and troubleshooting</li>
-              <li>Evaluated AMR/AGV delivery and fork-truck fleet efficiency, and mapped material flow into a <strong>shelf-relocation plan that reduced production waste</strong></li>
-            </ul>
-          </div>
-        </article>
+            <div class="job-main">
+              <h3>Advanced Manufacturing Engineering Intern</h3>
+              <ol class="points">
+                <li>Built and proposed an <strong>automated laser-etching station</strong> (structural frame, laser mount, machine-vision cameras) to mark serial numbers and UL labels for a production line, tying a PLC-controlled laser and Cognex vision cameras into a live Python/SQL tracking system.</li>
+                <li>Developed <strong>counter-sync logic</strong> (TCP communication plus a firmware-level patch) to keep laser, camera, and database counters aligned across 5 product configurations, and diagnosed and fixed a style-switching defect causing serial number mismatches.</li>
+                <li>Developed <strong>AI-based agents</strong> supporting manufacturing equipment maintenance and troubleshooting.</li>
+                <li>Evaluated AMR/AGV material delivery options and fork-truck fleet efficiency, and mapped material flow to develop a <strong>shelf-relocation plan that reduced production waste</strong>.</li>
+              </ol>
+            </div>
+          </article>
 
-        <article class="timeline-item fade-in">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card">
-            <div class="timeline-header">
-              <div>
-                <p class="timeline-date">May – August 2024 · Noblesville, IN</p>
-                <h3 class="timeline-role">Technical Projects Intern</h3>
-                <p class="timeline-term">Trucent Centrifuge Parts &amp; Repair</p>
+          <article class="job">
+            <div class="job-side">
+              <p class="mono job-when">May – Aug 2024</p>
+              <div class="job-co">
+                <span class="chip"><img src="images/trucent-cpr-logo.png" alt="Trucent Centrifuge Parts &amp; Repair" /></span>
               </div>
-              <img src="images/trucent-cpr-logo.png" alt="Trucent" class="company-logo" />
+              <p class="mono job-where">Noblesville, IN</p>
             </div>
-            <ul class="timeline-list">
-              <li>Analyzed inventory and worked with vendors to optimize aftermarket offerings and <strong>increase profit margins</strong></li>
-              <li>Improved spindle fitting by <strong>designing and manufacturing new lap tools</strong></li>
-              <li>Integrated part data into a <strong>new ERP system</strong>, organized barcode systems, and tested devices for flaws</li>
-            </ul>
+            <div class="job-main">
+              <h3>Technical Projects Intern</h3>
+              <ol class="points">
+                <li>Conducted inventory analysis and vendor communications to optimize aftermarket offerings and <strong>increase profit margins</strong>.</li>
+                <li>Improved spindle fitting by <strong>designing and manufacturing new lap tools</strong>.</li>
+                <li>Integrated part data into a <strong>new ERP system</strong>, organized barcode systems, and tested devices, recording flaws and inefficiencies.</li>
+              </ol>
+            </div>
+          </article>
+        </div>
+
+        <!-- Leadership -->
+        <div class="panel" role="tabpanel" id="panel-leadership" aria-labelledby="tab-leadership" tabindex="0" hidden>
+          <div class="cards-2">
+            <article class="card">
+              <div class="card-banner banner-light"><img src="images/vex-robotics.jpg" alt="VEX Robotics Competition" loading="lazy" /></div>
+              <div class="card-body">
+                <p class="mono card-when">Aug 2019 – May 2023 · Arcadia, IN</p>
+                <h3>Builder, Driver &amp; Team Lead</h3>
+                <p class="card-org">VEX Robotics Competition · Hamilton Heights High School</p>
+                <p class="card-text">I co-founded and led the school's 5-member team. I directed design, programming, and competition strategy under strict engineering constraints.</p>
+                <div class="stats">
+                  <div><strong data-count="34">34</strong><span>of 811 teams at 2023 Worlds</span></div>
+                  <div><strong data-count="3" data-suffix="×">3×</strong><span>World Championship qualifier</span></div>
+                  <div><strong data-count="15">15</strong><span>awards won</span></div>
+                </div>
+                <p class="fine mono">7th in Technology Division · 5 Tournament Champion · 5 Performance · 5 Judged</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-banner banner-dark"><img src="images/salt-company.jpg" alt="Salt Company" loading="lazy" /></div>
+              <div class="card-body">
+                <p class="mono card-when">May 2025 – Present · West Lafayette, IN</p>
+                <h3>Student Leader</h3>
+                <p class="card-org">Salt Company</p>
+                <p class="card-text">I lead weekly small group meetings and mentor members in their personal development. I also work with staff on campus-wide outreach initiatives that grew student engagement.</p>
+              </div>
+            </article>
           </div>
-        </article>
+        </div>
+
+        <!-- Certifications -->
+        <div class="panel" role="tabpanel" id="panel-certifications" aria-labelledby="tab-certifications" tabindex="0" hidden>
+          <article class="cert">
+            <a href="https://www.credential.net/143290772" target="_blank" rel="noopener" class="cert-img" aria-label="Open the verified credential">
+              <img src="images/lssgb.png" alt="Lean Six Sigma Green Belt certificate issued to Landon Brasky" loading="lazy" />
+            </a>
+            <div class="cert-body">
+              <span class="verified mono">✓ Verified credential</span>
+              <h3>Lean Six Sigma Green Belt</h3>
+              <p class="card-org">Institute of Industrial and Systems Engineers (IISE)</p>
+              <p class="card-text">DMAIC methodology, statistical analysis, and process improvement techniques for reducing waste and improving quality in manufacturing and operational environments.</p>
+              <dl class="cert-meta mono">
+                <div><dt>Issued</dt><dd>May 2025</dd></div>
+                <div><dt>Credential ID</dt><dd>143290772</dd></div>
+              </dl>
+              <a href="https://www.credential.net/143290772" target="_blank" rel="noopener" class="btn btn-line">Verify credential <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Projects -->
+        <div class="panel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" tabindex="0" hidden>
+          <div class="cards-2">
+            <article class="card card-project">
+              <div class="card-body">
+                <p class="mono card-when">P/01 · Personal project</p>
+                <h3>Automated Equity Screening &amp; Trading Algorithm</h3>
+                <p class="card-text">A Python algorithm that connects to market-data and brokerage APIs and continuously screens the equity market against custom value/momentum criteria. It automates trade execution and fund allocation to rebalance a live portfolio toward top-scoring positions.</p>
+                <p class="stack mono">Python · Market-data APIs · Brokerage APIs · Automation</p>
+              </div>
+            </article>
+            <article class="card card-project">
+              <div class="card-body">
+                <p class="mono card-when">P/02 · You're looking at it</p>
+                <h3>This Website</h3>
+                <p class="card-text">Designed and built from scratch in hand-written HTML, CSS, and JavaScript, with no frameworks. The scroll effects use transforms, so they run smoothly on phones too.</p>
+                <p class="stack mono">HTML · CSS · JavaScript · GitHub Pages</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ── CERTIFICATIONS ── -->
-  <section class="section section-alt" id="certifications">
-    <div class="section-inner">
-      <p class="section-eyebrow">Certifications</p>
-      <h2 class="section-title">Credentials</h2>
-
-      <div class="cert-feature fade-in">
-        <a href="https://www.credential.net/143290772" target="_blank" rel="noopener" class="cert-feature-img" aria-label="View Lean Six Sigma Green Belt credential">
-          <img src="images/lssgb.png" alt="Lean Six Sigma Green Belt certificate for Landon Brasky" />
-        </a>
-        <div class="cert-feature-body">
-          <span class="cert-badge">Verified</span>
-          <h3 class="cert-name">Lean Six Sigma Green Belt (LSSGB)</h3>
-          <p class="cert-date">Institute of Industrial and Systems Engineers (IISE) · May 14, 2025</p>
-          <p class="cert-desc">DMAIC methodology, statistical analysis, and process improvement for cutting waste and raising quality in manufacturing and operations.</p>
-          <a href="https://www.credential.net/143290772" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">View Credential →</a>
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <p class="label mono" data-reveal><span>03</span>Contact</p>
+        <h2 class="contact-title" id="contactTitle">Let's build<br><span class="outline">what's next.</span></h2>
+        <div class="contact-actions" data-reveal>
+          <a href="https://www.linkedin.com/in/landon-brasky-78458227b" target="_blank" rel="noopener" class="btn btn-solid btn-lg">Message me on LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="Resume/Landon_Resume_9_30_26.pdf" target="_blank" rel="noopener" class="btn btn-line btn-lg">Download resume <span aria-hidden="true">↓</span></a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- ── LEADERSHIP ── -->
-  <section class="section" id="leadership">
-    <div class="section-inner">
-      <p class="section-eyebrow">Leadership &amp; Involvement</p>
-      <h2 class="section-title">Beyond the Classroom</h2>
-
-      <div class="involvement-grid">
-        <article class="inv-card fade-in">
-          <div class="inv-img-wrap inv-img-contain" id="vexImgWrap">
-            <img src="images/vex-robotics.jpg" alt="VEX Robotics"
-                 onload="document.getElementById('vexImgWrap').classList.add('has-img')" />
-            <div class="inv-placeholder">VR</div>
-          </div>
-          <div class="inv-body">
-            <p class="inv-date">Aug 2019 – May 2023</p>
-            <h3 class="inv-role">Builder, Driver &amp; Team Lead</h3>
-            <p class="inv-org">VEX Robotics · Hamilton Heights High School</p>
-            <p class="inv-desc">I co-founded and led a 5-member team and directed its design, programming, and competition strategy.</p>
-            <div class="inv-stats">
-              <div><strong>3×</strong><span>Worlds qualifier</span></div>
-              <div><strong>15</strong><span>awards</span></div>
-              <div><strong>34th</strong><span>of 811 at Worlds</span></div>
-            </div>
-          </div>
-        </article>
-
-        <article class="inv-card fade-in">
-          <div class="inv-img-wrap" id="scImgWrap">
-            <img src="images/salt-company.jpg" alt="Salt Company"
-                 onload="document.getElementById('scImgWrap').classList.add('has-img')" />
-            <div class="inv-placeholder">SC</div>
-          </div>
-          <div class="inv-body">
-            <p class="inv-date">May 2025 – Present</p>
-            <h3 class="inv-role">Student Leader</h3>
-            <p class="inv-org">Salt Company · West Lafayette, IN</p>
-            <p class="inv-desc">I lead weekly small group meetings, mentor members in their personal development, and work with staff on campus-wide outreach that grew student engagement.</p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── PROJECTS ── -->
-  <section class="section section-alt" id="projects">
-    <div class="section-inner">
-      <p class="section-eyebrow">Projects</p>
-      <h2 class="section-title">What I've Built</h2>
-
-      <div class="projects-grid">
-        <article class="project-card fade-in">
-          <h3 class="project-title">Automated Equity Screening &amp; Trading Algorithm</h3>
-          <p class="project-desc">A Python algorithm that connects to market-data and brokerage APIs, screens the equity market against custom value and momentum criteria, and automatically rebalances a live portfolio toward top-scoring positions.</p>
-          <p class="project-stack">Python · Market Data APIs · Brokerage APIs · Automation</p>
-        </article>
-        <article class="project-card fade-in">
-          <h3 class="project-title">This Website</h3>
-          <p class="project-desc">I designed and built landonbrasky.com from scratch to show my work. It's hand-written HTML, CSS, and JavaScript hosted on GitHub Pages.</p>
-          <p class="project-stack">HTML · CSS · JavaScript · GitHub Pages</p>
-        </article>
-      </div>
-
-      <div class="toolkit fade-in">
-        <h3 class="toolkit-title">Toolkit</h3>
-        <p class="toolkit-list">Python · SQL / Database Design · Power BI · PLC Integration · Machine Vision (Cognex) · CAD (Fusion 360) · Lean Six Sigma / DMAIC · Material Flow Mapping · ERP &amp; Barcode Systems · Systems Testing &amp; Validation · AI Agents</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── CONTACT ── -->
-  <section class="section" id="contact">
-    <div class="section-inner contact-inner">
-      <p class="section-eyebrow">Contact</p>
-      <h2 class="section-title">Let's Connect</h2>
-      <p class="contact-sub">I'm graduating in May 2027 and looking for full-time engineering roles in manufacturing, automation, and process improvement.</p>
-      <div class="hero-actions contact-actions">
-        <a href="https://www.linkedin.com/in/landon-brasky-78458227b" target="_blank" rel="noopener" class="btn btn-primary">Message me on LinkedIn</a>
-        <a href="Resume/Landon_Resume_9_30_26.pdf" target="_blank" rel="noopener" class="btn btn-ghost">Download Resume</a>
-      </div>
-    </div>
-  </section>
+    </section>
 
   </main>
 
-  <footer class="footer">
-    <div class="footer-inner">
-      <p>© 2026 Landon Brasky · Industrial Engineering, Purdue University</p>
-    </div>
+  <footer class="footer wrap mono">
+    <span>© 2026 Landon Brasky</span>
+    <a href="#home">Back to top ↑</a>
   </footer>
 
   <script src="script.js"></script>
